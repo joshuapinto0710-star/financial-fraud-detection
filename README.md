@@ -13,6 +13,17 @@ The project studies binary classification of transactions using `Class` as the t
 - Save a deployable model bundle with its scaler, feature order, and classification threshold.
 - Demonstrate single-transaction inference through a Python module, an HTTP API, and an interactive dashboard.
 
+## Project Screenshots
+
+### Model Evaluation
+![Model Evaluation](screenshots/model-evaluation.png)
+
+### API Documentation
+![API Documentation](screenshots/api-docs.png)
+
+### Streamlit Dashboard
+![Dashboard](screenshots/dashboard.png)
+
 ## 2. Key features
 
 - Notebook-based data exploration and nested cross-validation.
