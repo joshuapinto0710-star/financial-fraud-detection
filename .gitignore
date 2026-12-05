@@ -1,0 +1,31 @@
+# Python environments
+.venv/
+.venv_repro_check/
+venv/
+env/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Testing and tooling
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Temporary and OS files
+*.log
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
+
+# Large raw dataset (obtain separately; see project documentation)
+data/raw/creditcard.csv
